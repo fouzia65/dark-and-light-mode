@@ -1,0 +1,15 @@
+@import "tailwindcss";
+:root{
+  --background-color: red;
+  --text-color: white;
+}
+
+[data-theme="dark"]{
+    --background-color: black;
+  --text-color: white;
+}
+
+.card{
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
